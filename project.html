@@ -87,6 +87,8 @@
                     </span>Status:</p></a>
 
                     <a href="http://109.134.69.191:4533/"><p class="text-lg text-gray-700 font-mono mt-2 px-2 text-center">IP: 109.134.69.191</p></a>
+
+                    <p class="text-lg text-gray-700 font-mono mt-2 px-2 text-center">Uptime: <span id="uptime">…</span></p>
                      
                     
             </div>
@@ -167,6 +169,32 @@
         </li>
     </ul>
 </footer>
+
+
+<script>
+(async () => {
+  const el = document.getElementById("uptime");
+  let up, t0;
+  try {
+    const res = await fetch("/uptime", { cache: "no-store" });
+    if (!res.ok) throw new Error("bad status");
+    up = parseFloat((await res.text()).split(" ")[0]);
+    if (Number.isNaN(up)) throw new Error("bad data");
+    t0 = Date.now();
+  } catch {
+    el.textContent = "offline";
+    return;
+  }
+  setInterval(() => {
+    let s = Math.floor(up + (Date.now() - t0) / 1000);
+    const d = Math.floor(s / 86400); s %= 86400;
+    const h = Math.floor(s / 3600);  s %= 3600;
+    const m = Math.floor(s / 60);    s %= 60;
+    el.textContent = `${d}d ${h}u ${m}m ${s}s`;
+  }, 1000);
+})();
+</script>
+
 
 </body>
 </html>
