@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="nl-BE">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Projectpagina voor de portfolio van Bharat Madho">
+    <title>Project 2</title>
+    <link rel="icon" type="image/png" href="assets/favicon.png"/>
+    <link rel="stylesheet" href="css/tailwind.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header class="flex tracking-tighter font-mono gap-4 justify-between p-1 md:p-4 bg-gradient-to-r from-white-100 via-blue-400 to-[#b8e6fe]">
+        <a rel="noopener noreferrer" href="index.html" aria-label="logo Bharat">
+            <img class="w-34 h-12 md:w-48 md:h-16" alt="logo Bharat" src="assets/logo2.svg">
+        </a>
+
+        <input type="checkbox" id="menu-knop" class="peer sr-only" aria-label="menu-knop"/>
+        
+        
+        <nav class="hidden peer-checked:block sm:block md:text-2xl flex flex-cols text-center" aria-label="Hoofdmenu">    
+            <div id="menu" class="cursor-pointer no-underline p-4 gap-2">
+            <ul>
+            <li class="delay-125 duration-400 px-1 block rounded-sm relative after:bg-blue-800 after:absolute after:h-1 after:w-0 after:bottom-0 after:left-0 hover:after:w-full after:transition-all after:duration-300">
+                <a href="index.html">Home</a>
+            </li>
+            <li class="delay-125 duration-400 px-1 block rounded-sm relative after:bg-blue-800 after:absolute after:h-1 after:bottom-0 after:left-0 after:w-full after:transition-all after:duration-300">
+                <a href="project.html" aria-current="page">Project</a>
+            </li>
+            <li class="delay-125 duration-400 px-1 block rounded-sm relative after:bg-blue-800 after:absolute after:h-1 after:w-0 after:bottom-0 after:left-0 hover:after:w-full after:transition-all after:duration-300">
+                <a href="portfolio.html">Portfolio</a>
+            </li>
+            <li class="delay-125 duration-400 px-1 block rounded-sm relative after:bg-blue-800 after:absolute after:h-1 after:w-0 after:bottom-0 after:left-0 hover:after:w-full after:transition-all after:duration-300">
+                <a href="contact.html">Contact</a>
+            </li>
+            </ul>
+            </div>    
+
+        </nav>
+        <label for="menu-knop" class="cursor-pointer rounded-xl border border-[#043DCD] peer-focus-visible:outline-2 sm:hidden w-12 h-8 mt-4 bg-sky-50 text-sm">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-full h-full" viewBox="0 0 24 24">
+                <rect x="3" y="5" width="18" height="2" rx="1"/>
+                <rect x="3" y="11" width="18" height="2" rx="1"/>
+                <rect x="3" y="17" width="18" height="2" rx="1"/>
+            </svg>
+        </label>
+    </header>
+
+
+
+    <main class="mb-0 md:mb-20">
+
+
+
+        <h1 class="ibm-font bg-[#DBE5FF] text-[#043DCD] px-12 py-12  text-6xl text-center md:text-left rounded-lg sm:rounded-none mt-4 mb-2">Project</h1>
+        
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-1 sm:gap-2 lg:gap-4 xl:gap-12 sm:m-2 md:mx-4">
+       <div class="bg-[#b8e6fe] p-2 rounded-lg sm:rounded-sm shadow-xl flex items-center justify-between flex-col md:py-4 py-0 col-span-2">
+            <div class="m-4">
+                    
+                    <p class="text-center text-xl font-bold hidden md:block">Music streaming & library service</p>
+                    <p class="text-center py-4 text-xl hidden md:block text-gray-600">Zelfgehoste media bibliotheek voor muziek en archivaal van zelfgemaakte muziek.</p>
+                    
+                    <div class="border border-cyan-500 md:rounded-xs p-4 rounded-lg">
+                    <a class="flex flex-col flex-wrap text-sm lg:text-xl"> <img src="assets/navi.png" class="rounded-sm w-full h-full" alt="Project" aria-label="navidrome interface"></a>
+                    </div>
+                    <p class="text-xl text-center font-semibold mt-8">Beschrijving</p>
+                    <p class="text-lg text-left mt-2 px-4">Voor dit project heb ik een zelfgehost muziekstreamingplatform, Navidrome, gedeployed, om mijn persoonlijke muziekcollectie toegankelijk te maken via een webinterface en SubSonic compatibele muziekclients. De dienst is zo geconfigureerd dat mijn muziekopslag, metadata en albumcovers zichtbaar zijn voor mijn vrienden en familie.</p>
+                    <p class="text-xl text-center font-semibold mt-4">Skills</p>
+                    <div class=" text-xl mt-4 justify-center text-center flex flex-wrap gap-8">
+                        <p class="bg-sky-300 w-36 border rounded-full">Linux</p>
+                        <p class="bg-sky-300 w-36 border rounded-full">Docker</p>
+                        <p class="bg-sky-300 w-36 border rounded-full">HTTP</p>
+                        <p class="bg-sky-300 w-36 border rounded-full">Management</p>
+                        <p class="bg-sky-300 w-36 border rounded-full ">Compression</p>       
+                        <p class="bg-sky-300 w-36 border rounded-full">FTP</p>          
+                    </div>
+                    
+                    <p class="text-xl text-center font-semibold mt-4">Status</p>
+
+                    <a class="flex items-center justify-center">
+                    <p class="w-48 pr-6 flex items-center justify-center text-lg text-center text-gray-700 font-mono mt-2 border border-[#48BA85] rounded-full bg-[#DEFBE6] after:ml-1.5 after:font-bold after:content-['Actief']">
+                    <span class="relative flex size-3 mx-4">
+                    <span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-sky-900 opacity-100"></span>
+                    <span class="relative inline-flex size-3 rounded-full bg-sky-500"></span>
+                    </span>Status:</p></a>
+
+                    <a href="http://109.134.69.191:4533/"><p class="text-lg text-gray-700 font-mono mt-2 px-2 text-center">IP: 109.134.69.191</p></a>
+                     
+                    
+            </div>
+            
+        </div>
+
+        <aside class="m-0 bg-sky-100 px-2 rounded-lg sm:rounded-sm shadow-xl">
+            <div class="text-center flex items-center justify-center flex-col m-4">
+                <a class="inline-flex items-center gap-2 rounded-lg px-4 my-0"> 
+                <svg version="1.1" xmlns="http://www.w3.org/2000/svg" width="50.000000pt" height="50.000000pt" viewBox="0 0 500.000000 500.000000" aria-hidden="true" preserveAspectRatio="xMidYMid meet"> <g transform="translate(0.000000,500.000000) scale(0.100000,-0.100000)" fill="#000000" stroke="none"> <path fill="#2F6DFF" d="M1491 3753 l0 -88 181 -125 182 -125 505 -5 506 -5 55 -26 c102 -49 171 -142 186 -251 10 -75 -25 -176 -84 -235 -64 -66 -126 -93 -228 -101 l-82 -7 46 -32 c257 -174 455 -313 494 -345 105 -87 146 -254 99 -407 -41 -135 -153 -245 -290 -285 -46 -14 -119 -16 -464 -16 l-409 0 -122 -82 c-66 -45 -173 -118 -236 -162 -63 -45 -148 -103 -189 -131 l-73 -50 718 -3 c403 -1 756 2 804 7 283 31 502 213 593 489 18 56 22 89 21 202 -1 127 -3 140 -33 222 -58 156 -157 276 -297 364 l-75 46 59 54 c73 66 136 161 169 256 21 60 26 92 26 178 1 119 -12 191 -53 290 -80 194 -262 359 -465 424 -105 33 -180 36 -862 36 l-683 0 1 -87z"/> <path fill="#3767C7" d="M1480 3226 l0 -265 151 -107 c83 -58 179 -125 213 -147 33 -22 127 -87 207 -143 80 -57 186 -132 237 -166 50 -35 180 -125 289 -201 490 -342 483 -338 533 -331 61 9 86 19 131 55 80 63 102 178 53 277 -33 66 -50 81 -300 252 -115 79 -256 177 -314 217 -58 39 -159 109 -225 154 -66 45 -154 106 -195 134 -413 286 -638 440 -702 484 l-78 52 0 -265z"/><path fill="#3666C6" d="M1480 2087 c0 -388 3 -708 8 -710 6 -5 64 43 330 275 l102 89 0 369 0 369 -117 83 c-65 46 -149 106 -188 133 -38 27 -85 60 -102 73 l-33 24 0 -705z"/></g>
+                </svg>
+
+                </a>
+                
+                    <p class="text-xl font-bold">Recente projecten</p>
+            <div class="w-full mt-4 ">
+            <div class="grid grid-cols-1 ">
+            <div class="grid grid-cols-2 lg:rounded-r-full rounded-none my-4 bg-[#b8e6fe] md:shadow-xl">
+            <div>
+                <a href="project.html"><img src="assets/nix.webp" class="rounded-sm h-full object-cover" alt="project 1" aria-label="project 1"></a>
+            </div>
+            <div class=" m-4 pr-4 h-full ">
+              <h2 class="text-left font-bold">Home Server</h2>
+              <p class="mt-1 text-left">Lorem ipsum dolor sit amet consectetur adipisicing elit. Inventore, soluta.</p>
+              
+            </div>
+            
+            </div>
+            <div class="grid grid-cols-2 lg:rounded-r-full rounded-none my-4 bg-[#b8e6fe] md:shadow-xl">
+            <div>
+                <a href="project2.html"><img src="assets/navi.webp" class="rounded-sm h-full object-cover" alt="project 2" aria-label="project 2"></a>
+            </div>
+            <div class="m-4 pr-4 h-full">
+              <h2 class="text-left font-bold">Music streaming service</h2>
+              <p class="mt-1 text-left">Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquid, rerum.</p>
+            </div>
+            
+           
+            </div>
+            <div class="grid grid-cols-2 my-4 bg-[#b8e6fe] lg:rounded-r-full rounded-none md:shadow-xl">
+            <div>
+                <a href="project3.html"><img src="assets/topology.svg" class="rounded-sm h-full object-cover" alt="project 3" aria-label="project 3"></a>
+            </div>
+            <div class=" m-4 pr-4 h-full ">
+              <h2 class="text-left font-bold">Thuisnetwerk</h2>
+              <p class="mt-1 text-left">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Impedit, ea.
+              </p>
+            </div>
+            
+           
+            </div>
+            
+            </div>
+                        
+            </div>
+
+            </div>
+    
+        </aside>
+    </div>
+    </main>
+
+<footer class="bg-gradient-to-r from-[#000000] via-blue-400 to-[#b8e6fe] fixed hidden md:block bottom-0 left-0 z-20 w-full p-4 border-t border-default shadow-sm md:flex md:items-center md:justify-between md:p-6">
+    <h2 class="text-gray-300 font-serif text-sm text-body sm:text-center">&copy; 2026 <a href="tos.html" class="">Bharat Madho</a>. All Rights Reserved.
+    </h2>
+    <ul class="flex flex-wrap items-center mt-3 text-sm font-medium text-body sm:mt-0">
+        <li>
+            <a href="index.html" class="hover:underline me-4 md:me-6">Home</a>
+        </li>
+        <li>
+            <a href="project.html" class="underline me-4 md:me-6">Project</a>
+        </li>
+        <li>
+            <a href="portfolio.html" class="hover:underline me-4 md:me-6">Portfolio</a>
+        </li>
+        <li>
+            <a href="contact.html" class="hover:underline me-4">Contact</a>
+        </li>
+    </ul>
+</footer>
+
+
+
+</body>
+</html>
