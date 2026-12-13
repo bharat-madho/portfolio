@@ -1,149 +1,372 @@
 <!DOCTYPE html>
 <html lang="nl-BE">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Homepagina voor de portfolio van Bharat Madho">
     <title>Home</title>
-    <link rel="icon" type="image/png" href="assets/favicon.png"/>
+    <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <meta name="theme-color" content="#1d4ed8" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#1e3a8a" media="(prefers-color-scheme: dark)">
     <link rel="stylesheet" href="css/tailwind.css">
     <link rel="stylesheet" href="css/style.css">
+    <script defer src="js/menu.js"></script>
+    <script defer src="js/dark-mode.js"></script>
+    <script defer src="js/jaar.js"></script>
 </head>
 
-<body>
-    <header class="flex tracking-tighter font-mono gap-4 justify-between p-1 md:p-4 bg-gradient-to-r from-[#FFFFFF] via-blue-400 to-[#b8e6fe]">
-        <a rel="noopener noreferrer" href="index.html" aria-label="logo Bharat">
-            <img class="w-34 h-12 md:w-48 md:h-16" alt="logo Bharat" src="assets/logo2.svg">
-        </a>
+<body class="ibm-font  dark:bg-[#0b1120] text-black dark:text-[#E5EDFF]">
+    <header
+    class="flex tracking-tighter flex-wrap items-center justify-between mx-auto px-4 bg-gradient-to-r from-[#FFFFFF] via-blue-400 to-[#b8e6fe] dark:from-[#0B1120] dark:via-[#1E4FBF] dark:to-[#0F2A5C]">
 
-        <input type="checkbox" id="menu-knop" class="peer sr-only" aria-label="menu-knop" aria-controls="mobile-menu"/>
-        
-        
-        <nav class="hidden peer-checked:block sm:block md:text-2xl flex flex-cols text-center" aria-label="Hoofdmenu" role="navigation">    
-            <div id="menu" class="cursor-pointer no-underline p-4 gap-2">
-            <ul>
-            <li class="delay-125 duration-400 px-1 block rounded-sm relative after:bg-blue-800 after:absolute after:h-1 after:bottom-0 after:left-0 after:w-full after:transition-all after:duration-300">
-                <a href="index.html" aria-current="page">Home</a>
-            </li>
-            <li class="delay-125 duration-400 px-1 block rounded-sm relative after:bg-blue-800 after:absolute after:h-1 after:w-0 after:bottom-0 after:left-0 hover:after:w-full after:transition-all after:duration-300">
-                <a href="project.html">Project</a>
-            </li>
-            <li class="delay-125 duration-400 px-1 block rounded-sm relative after:bg-blue-800 after:absolute after:h-1 after:w-0 after:bottom-0 after:left-0 hover:after:w-full after:transition-all after:duration-300">
-                <a href="portfolio.html">Portfolio</a>
-            </li>
-            <li class="delay-125 duration-400 px-1 block rounded-sm relative after:bg-blue-800 after:absolute after:h-1 after:w-0 after:bottom-0 after:left-0 hover:after:w-full after:transition-all after:duration-300">
-                <a href="contact.html">Contact</a>
-            </li>
-            </ul>
-            </div>    
+    <a rel="noopener noreferrer" href="index.html" aria-label="logo Bharat" class="order-1 sm:order-first">
+        <img class="w-34 h-12 md:w-48 md:h-16 hidden sm:block" alt="logo Bharat" src="assets/logo2.svg" />
+        <img class="size-12 sm:hidden block" alt="logo Bharat" src="assets/logo_small2.svg" />
+    </a>
 
-        </nav>
-        <label for="menu-knop" class="cursor-pointer rounded-xl border border-[#043DCD] peer-focus-visible:outline-2 sm:hidden w-12 h-8 mt-4 bg-sky-50 text-sm">
-            <svg xmlns="http://www.w3.org/2000/svg" class="w-full h-full" viewBox="0 0 24 24">
-                <rect x="3" y="5" width="18" height="2" rx="1"/>
-                <rect x="3" y="11" width="18" height="2" rx="1"/>
-                <rect x="3" y="17" width="18" height="2" rx="1"/>
+    <div class="contents sm:flex">
+        <input type="checkbox" id="menu-knop" class="peer sr-only" aria-label="menu-knop" aria-controls="mobile-menu" />
+
+        <!-- hamburger -->
+        <label for="menu-knop"
+            class="order-2 ml-auto flex sm:hidden cursor-pointer w-12 h-8 rounded-xl border border-[#043DCD] bg-sky-50 text-black peer-focus-visible:outline-2
+                   dark:border-[#5B8DFF] dark:bg-[#1C2F4D] dark:text-[#E5EDFF]">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-full h-full fill-current" viewBox="0 0 24 24">
+                <rect x="3" y="5" width="18" height="2" rx="1" />
+                <rect x="3" y="11" width="18" height="2" rx="1" />
+                <rect x="3" y="17" width="18" height="2" rx="1" />
             </svg>
         </label>
-    </header>
 
+        <!-- nav -->
+        <nav class="order-4 sm:order-2 basis-full sm:basis-auto uppercase font-mono hidden w-full sm:w-auto peer-checked:block sm:block mx-2 pb-2 sm:pb-0 text-right"
+            aria-label="Hoofdmenu" role="navigation">
 
-    <div class="bg-gradient-to-t from-[#b8e6fe] via-red-400 to-blue-400 mt-4 rounded-lg md:rounded-none">
-        <section class="bg-center bg-blend-multiply px-6 md:py-16 py-4 text-center">
-        <h1 class="ibm-font mb-2 text-4xl font-bold text-[#000042]">Bharat Madho</h1>
-        <p class="text-lg m-4 text-gray-900">Student systeem- en netwerkbeheer aan AP Hogeschool</p>
-        
-        <a rel="noopener noreferrer" href="portfolio.html" aria-label="portfolio" class="inline-flex items-center gap-2 rounded-lg px-6 py-4 font-semibold text-gray-900 hover:bg-gray-300 bg-gradient-to-r from-[#b8e6fe] to-blue-400 hover:from-blue-600 hover:to-sky-100 border hover:border-blue-600 border-sky-300 hover:shadow-xl hover:shadow-blue-700 shadow-lg cursor-pointer ">Bekijk mijn projecten<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-5" aria-hidden="true">
-            <path d="M5 12h14M13 6l6 6-6 6"/>
-        </svg>
-        </a>
-        
-        </section>   
-    </div>
-    
-    <main class="mb-0 md:mb-20">
-    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-1 sm:gap-2 lg:gap-4 xl:gap-12 sm:m-2 md:m-4 pt-4 pb-0.5">
-        <div class="md:col-span-2 md:shadow-xl sm:rounded-sm bg-sky-100">
-          <h2 class="text-center font-bold px-4 md:py-2 text-3xl my-4">Recente Projecten</h2>
-          <p class="text-center px-4 md:p-4 hidden md:block">Een overzicht van projecten die ik tijdens mijn opleiding en in mijn vrije tijd heb gerealiseerd. Van Linux-servers en netwerkinfrastructuur tot mediahosting en cybersecurity: elk project heeft bijgedragen aan mijn technische groei.</p>
-          <div class="text-center grid md:grid-cols-3 grid-cols-1 ">
-            <div class=" m-4 border border-[#000000] rounded-full md:rounded-sm bg-[#b8e6fe] md:shadow-xl">
-              <a href="project.html"><img src="assets/nix.webp" class="w-full h-36 rounded-full object-cover md:rounded md:w-full" alt="p1">
-              <h2 class="text-center font-bold px-2 my-1">Homeserver</h2>
-              <p class="px-2 my-4 hidden md:block">Zelfgehoste NixOS-server voor systeembeheer, configuratiebeheer en het hosten van diverse diensten.</p></a>
+            <ul class="flex flex-col sm:flex-row sm:gap-4 md:text-xl sm:pt-3">
+                <li>
+                    <a href="index.html" aria-current="page" class="group">Home
+                        <span class="block w-full h-1 rounded-full bg-[#043DCD] dark:bg-[#5B8DFF]"></span>
+                    </a>
+                </li>
+                <li class="group relative">
+                    <a href="portfolio.html" class="group">Portfolio
+                        <span
+                            class="block max-w-0 group-hover:max-w-full transition-all duration-500 h-1 rounded-full bg-[#043DCD] dark:bg-[#5B8DFF]"></span>
+                    </a>
+                    <ul
+                        class="sm:absolute right-0 top-full hidden min-w-max rounded-lg border dark:border-[#5B8DFF] dark:bg-[#111C33] border-[#043DCD] bg-sky-50 p-4 shadow group-hover:block group-focus-within:block">
+                        <li>
+                            <a href="homeserver.html"
+                                class="group block rounded px-3 py-2 hover:bg-gray-200 dark:hover:bg-[#1E2A44] hover:underline hover:underline-offset-8">Home Server
+                            </a>
+                        </li>
+                        <li>
+                            <a href="navidrome.html"
+                                class="block rounded px-3 py-2 hover:bg-gray-200 dark:hover:bg-[#1E2A44] hover:underline hover:underline-offset-8">Music
+                                streaming service
+                            </a>
+                        </li>
+                        <li>
+                            <a href="thuisnetwerk.html"
+                                class="block rounded px-3 py-2 hover:bg-gray-200 dark:hover:bg-[#1E2A44] hover:underline hover:underline-offset-8">Thuisnetwerk</a>
+                        </li>
+                        <li>
+                            <a href="webwiz.html"
+                                class="block rounded px-3 py-2 hover:bg-gray-200 dark:hover:bg-[#1E2A44] hover:underline hover:underline-offset-8">Webwiz</a>
+                        </li>
+                        <li>
+                            <a href="webtechnologie.html"
+                                class="block rounded px-3 py-2 hover:bg-gray-200 dark:hover:bg-[#1E2A44] hover:underline hover:underline-offset-8">Portfolio-website</a>
+                        </li>
+                        <li>
+                            <a href="backup.html"
+                                class="block rounded px-3 py-2 hover:bg-gray-200 dark:hover:bg-[#1E2A44] hover:underline hover:underline-offset-8">Back-ups</a>
+                        </li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="contact.html" class="group">Contact
+                        <span
+                            class="block max-w-0 group-hover:max-w-full transition-all duration-500 h-1 rounded-full bg-[#043DCD] dark:bg-[#5B8DFF]"></span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+
+        <!-- thema-knop -->
+        <div class="order-3 flex items-center self-center gap-4 sm:pt-2 mx-2">
+            <span class="hidden sm:block h-8 w-px bg-gray-400 dark:bg-gray-500" aria-hidden="true"></span>
+
+            <div class="relative inline-flex h-10 w-10">
+                <button
+                    id="modus-knop"
+                    type="button"
+                    aria-label="Wissel tussen licht en donker"
+                    class="h-full w-full cursor-pointer rounded-lg text-[0px] hover:bg-white/40 dark:hover:bg-gray-700"
+                ></button>
+
+                <!-- zon: zichtbaar in donkere modus -->
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"
+                    class="pointer-events-none absolute inset-0 m-auto hidden h-6 w-6 text-gray-700 dark:block dark:text-gray-200" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m6.364.386-1.591 1.591M21 12h-2.25m-.386 6.364-1.591-1.591M12 18.75V21m-4.773-4.227-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636M15.75 12a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0Z" />
+                </svg>
+
+                <!-- maan: zichtbaar in lichte modus -->
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"
+                    class="pointer-events-none absolute inset-0 m-auto block h-6 w-6 text-gray-700 dark:hidden dark:text-gray-200" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M21.752 15.002A9.72 9.72 0 0 1 18 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 0 0 3 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 0 0 9.002-5.998Z" />
+                </svg>
             </div>
-            <div class="m-4 border border-[#000000] rounded-full md:rounded-sm bg-[#b8e6fe] md:shadow-xl">
-              <a href="project2.html"><img src="assets/navi.webp"  class="w-full h-36 rounded-full object-cover md:rounded md:w-full" alt="p2">
-              <h2 class="text-center font-bold px-2 my-1">Muziek bibliotheek</h2>
-              <p class="px-2 my-4 hidden md:block">Persoonlijke Navidrome-streamingdienst voor het beheren en afspelen van een eigen muziekbibliotheek.</p></a>
-            </div>
-            <div class="m-4 border border-[#000000] rounded-full md:rounded-sm bg-[#b8e6fe] md:shadow-xl">
-              <a href="project3.html"><img src="assets/topology.svg" class=" h-36 rounded-full object-cover md:rounded w-full" alt="project 3">
-              <h2 class="text-center font-bold px-2 my-1">Thuisnetwerk</h2>
-              <p class="px-2 my-4 hidden md:block">gesegmenteerde thuisnetwerk met verschillende VLAN regels</p></a>
-              
-            </div>
-          </div>
         </div>
-           
-        
-       
-        <aside class="lg:col-span-1 bg-[#b8e6fe] p-2 rounded-lg sm:rounded-sm shadow-none md:shadow-xl">
-            <div class="text-center flex items-center justify-center flex-col">
-                <div class="flex items-center gap-4 flex-col">
-                <img src="assets/photo2.webp" alt="Bharat Madho" aria-hidden="true" class="size-48 rounded-full object-contain"/>
-                
-                    <h2 class="text-xl font-bold">Bharat Madho</h2>
-                    <p class="text-gray-600 font-semibold">Student systeem- en netwerkbeheer</p>
-                    <p class="text-center justify-between">Ik ben Bharat Madho, een gedreven en nieuwsgierige student met een sterke interesse in technologie en digitale innovatie. Ik werk graag aan uiteenlopende projecten waarin ik mijn technische kennis kan toepassen en tegelijkertijd nieuwe vaardigheden kan ontwikkelen.
-
-                    Mijn interesse gaat onder andere uit naar computers, software, netwerken en cybersecurity. Ik ben zelfstandig, leergierig en houd ervan om problemen te analyseren en praktische 
-                    </p>
-                    
-                    <div class="grid grid-cols-4 gap-4">
-                        <a><img src="assets/cookie.webp" alt="no cookies badge" aria-hidden="true" class=""></a>
-                        <a><img src="assets/html5.webp" alt="HTML5 validated badge" aria-hidden="true" class=""></a>
-                        <a><img src="assets/mobilefriendly.webp" alt="mobile friendly badge" aria-hidden="true" class=""></a>
-                        <a rel="noopener noreferrer" href="https://lynx.browser.org/"><img src="assets/lynx.webp" alt="lynx browser badge" aria-hidden="true" class="h-full"></a>
-                        
-                        <!-- <a rel="noopener noreferrer" href="https://nicotine-plus.org/"><img src="assets/slsk.png" alt="logo soulseek" class=""></a>
-                        <a rel="noopener noreferrer" href=""><img src="assets/catboys.webp" alt="logo catboys" class=""></a>
-                        <a rel="noopener noreferrer" href="https://badge.les.bi"><img title="gay" src="https://badge.les.bi/88x31/gay/gay/half/outset.svg"></a>
-                         -->
-                        
+    </div>
+</header>
 
 
-                        
-                        
-                        
-                        
-                        
+    
+
+    <main class="mb-0 md:mb-20">
+        <div class="bg-gradient-to-t from-[#b8e6fe] via-red-400 to-blue-400 dark:from-[#1E4FBF] dark:via-[#7F2F45] dark:to-[#0F2A5C] mt-4 rounded-lg md:rounded-none">
+        <section class="bg-center bg-blend-multiply px-6 md:py-16 py-4 text-center">
+            <h1 class="mb-2 text-4xl  text-[#000042] dark:text-white">Bharat Madho</h1>
+            <p class="text-lg m-4 text-[#000042] dark:text-[#E5EDFF]">Student systeem- en netwerkbeheer aan AP Hogeschool</p>
+
+
+            <a rel="noopener noreferrer" href="portfolio.html" aria-label="Projecten portfolio"
+                class="inline-flex items-center gap-4 rounded-lg px-8 py-4 font-semibold text-[#000042] dark:text-[#E5EDFF] dark:hover:text-[#000042] hover:bg-gray-300 bg-gradient-to-r from-[#b8e6fe] to-blue-400 dark:from-[#1E3A5F] dark:to-[#1E4FBF] hover:from-blue-500 hover:to-sky-200 ring ring-sky-600 dark:ring-[#5B8DFF] hover:drop-shadow-blue-500 hover:drop-shadow-2xl shadow-2xl cursor-pointer ">Bekijk mijn projecten<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-5"
+                    aria-hidden="true">
+                    <path d="M5 12h14M13 6l6 6-6 6" />
+                </svg>
+            </a>
+
+        </section>
+    </div>
+        <div
+            class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-1 sm:gap-2 lg:gap-4 xl:gap-12 sm:m-2 md:m-4 pt-4 pb-0.5">
+            <div class="md:col-span-2 md:shadow-xl sm:rounded-sm dark:bg-[#101A2E] bg-sky-100">
+                <h2 class="text-center font-bold px-4 md:py-2 text-3xl my-4">B-Solutions</h2>
+                <p class="px-4 md:p-4 my-12 md:py-0 text-sm dark:text-[#E5EDFF]">
+                    Welkom op mijn portfolio! Mijn naam is Bharat en ik ben een enthousiaste en leergierige student met
+                    een grote interesse in
+                    technologie, IT en digitale innovatie. Ik ben iemand die graag nieuwe dingen ontdekt, problemen
+                    oplost en zichzelf voortdurend probeert te verbeteren. Vooral de wereld van computers, netwerken en
+                    software spreekt mij aan. Mijn interesse in technologie begon al op jonge leeftijd en is door de
+                    jaren heen uitgegroeid tot een echte passie.
+                    <br>
+                    <br>
+                    Ik houd mij graag bezig met <span class="font-bold dark:text-[#FFFFFF]">Linux, computersystemen en netwerkbeheer</span>.
+                    Zo experimenteer ik met
+                    verschillende Linux-distributies en bouw en beheer ik mijn eigen <span
+                        class="font-bold dark:text-[#FFFFFF]">homelab</span>. Hierin werk ik met
+                    <span class="font-bold dark:text-[#FFFFFF]">servers, virtuele machines, netwerkconfiguraties</span> en verschillende
+                    diensten. Ik vind het interessant
+                    om te begrijpen hoe systemen achter de schermen werken en hoe verschillende technologieën met elkaar
+                    verbonden zijn. Daarbij leer ik het liefst door zelf aan de slag te gaan en dingen in de praktijk
+                    uit te proberen.
+                    <br>
+                    <br>
+                    Naast IT heb ik ook een grote interesse in muziek en <span
+                        class="font-bold dark:text-[#FFFFFF]">audiotechnologie</span>. Ik ben bezig met
+                    muziekproductie en vind het boeiend om de technische en creatieve kanten van audio te combineren.
+                    Van muziek produceren tot het opzetten van streamingdiensten en internetradio: ik vind het leuk om
+                    ideeën om te zetten in werkende projecten.
+                    <br>
+                    <br>
+                    Ik omschrijf mezelf als <span class="font-bold dark:text-[#FFFFFF]">zelfstandig, nieuwsgierig en praktisch
+                        ingesteld</span>. Wanneer ik ergens
+                    interesse in heb, verdiep ik mij er graag volledig in. Ik ben niet bang om fouten te maken, want
+                    juist door te experimenteren en problemen op te lossen leer ik het meest.
+                    <br>
+                    <br>
+                    Met dit portfolio wil ik een beeld geven van mijn interesses, vaardigheden en projecten. Het is een
+                    verzameling van wat ik tot nu toe heb geleerd en gerealiseerd, maar ook een weerspiegeling van mijn
+                    motivatie om mezelf verder te ontwikkelen. Ik kijk ernaar uit om mijn kennis uit te breiden, nieuwe
+                    uitdagingen aan te gaan en mijn technische en creatieve vaardigheden verder te verfijnen.
+                </p>
+
+                <div class="hidden md:block">
+
+                    <p class="border-2 rounded-full w-full dark:border-[#5B8DFF] border-[#043DCD] my-8"></p>
+
+                    <div class="text-center grid md:grid-cols-3 grid-cols-1 ">
+                        <div class=" m-4 border border-[#000000] dark:border-[#5B8DFF] rounded-full md:rounded-sm dark:bg-[#1C2F4D] bg-[#b8e6fe] md:shadow-xl">
+                            <a href="homeserver.html"><img src="assets/nix.webp"
+                                    class="w-full h-36 rounded-full object-cover md:rounded md:w-full" alt="p1">
+                                <h2 class="text-center font-bold px-12 sm:px-2 my-1 font-mono tracking-widest">
+                                    Homeserver</h2>
+                                <p class="px-2 my-4 hidden md:block">Zelfgehoste NixOS-server voor systeembeheer en het
+                                    hosten van diverse diensten.</p>
+                            </a>
+                        </div>
+                        <div class="m-4 border border-[#000000] dark:border-[#5B8DFF] rounded-full md:rounded-sm dark:bg-[#1C2F4D] bg-[#b8e6fe] md:shadow-xl">
+                            <a href="navidrome.html"><img src="assets/navi.webp"
+                                    class="w-full h-36 rounded-full object-cover md:rounded md:w-full" alt="p2">
+                                <h2 class="text-center font-bold px-12 sm:px-2 my-1 font-mono tracking-widest">Muziek
+                                    bibliotheek</h2>
+                                <p class="px-2 my-4 hidden md:block">Persoonlijke Navidrome-streamingdienst voor het
+                                    beheren
+                                    en streamen van een eigen muziek bibliotheek.</p>
+                            </a>
+                        </div>
+                        <div class="m-4 border border-[#000000] dark:border-[#5B8DFF] rounded-full md:rounded-sm dark:bg-[#1C2F4D] bg-[#b8e6fe] md:shadow-xl">
+                            <a href="thuisnetwerk.html"><img src="assets/topology.svg"
+                                    class=" h-36 rounded-full object-cover md:rounded w-full" alt="project 3">
+                                <h2 class="text-center font-bold px-12 sm:px-2 my-1 font-mono tracking-widest">
+                                    Thuisnetwerk</h2>
+                                <p class="px-2 my-4 hidden md:block">Gesegmenteerde thuisnetwerk met verschillende VLAN
+                                    regels</p>
+                            </a>
+
+                        </div>
                     </div>
-                    
                 </div>
             </div>
-        </aside>
-    </div>
+
+
+
+            <aside class="lg:col-span-1 dark:bg-[#152238] bg-[#b8e6fe] p-2 rounded-lg sm:rounded-sm shadow-none md:shadow-xl">
+                <div class="text-center flex items-center justify-center flex-col">
+                    <div class="flex items-center gap-4 flex-col">
+                        <img src="assets/photo2.webp" fetchpriority="high" alt="Bharat Madho" aria-hidden="true"
+                            class="size-48 rounded-full object-contain" />
+
+                        <h2 class="text-xl font-bold">Bharat Madho</h2>
+                        <p class="text-gray-600 dark:text-[#9FB3D9] font-semibold">Student systeem- en netwerkbeheer</p>
+                        <p class="text-center justify-between font-bold">Dit is een studentenproject. Ik bied momenteel
+                            geen diensten aan en verkoop geen producten. Op dit moment ben ik actief op zoek naar een
+                            stageplaats binnen systeem- en netwerkbeheer.
+                        </p>
+
+                        <p class="border-2 rounded-full w-full dark:border-[#5B8DFF] border-[#043DCD] md:my-8"></p>
+
+                        <div
+                            class="grid grid-cols-1 text-sm sm:grid-cols-2 sm:text-lg lg:grid-cols-4 mx-4">
+                            <a class="flex flex-col flex-wrap items-center"
+                                href="https://github.com/bharat-madho/portfolio" target="_blank" rel="noopener"
+                                role="button">
+                                <img src="assets/github.svg" class="size-12" alt="GitHub icon">Github
+                            </a>
+                            <a class="flex flex-col flex-wrap items-center" href="http://109.134.69.191:800/website/"
+                                target="_blank" rel="noopener" role="button">
+                                <img src="assets/servers.svg" class="size-12" alt="Server icon">Homelab server
+                            </a>
+                            <a class=" flex flex-col flex-wrap  items-center" href="mailto:bharat.madho@student.ap.be"
+                                target="_blank" rel="noopener" role="button">
+                                <img src="assets/email.svg" class="size-12" alt="Email icon">Email
+                            </a>
+                            <a class="  flex flex-col flex-wrap items-center" href="https://wa.me/qr/4MSDXUIKOG4NI1"
+                                target="_blank" rel="noopener" role="button">
+                                <img src="assets/whatsapp.svg" class="size-12" alt="Whatsapp icon">WhatsApp
+                            </a>
+
+
+
+                            <!-- <a class="md:mt-12 flex flex-col flex-wrap text-sm lg:text-lg items-center" href="http://109.134.69.191:800/" target="_blank" rel="noopener" role="button">
+                                <img src="assets/servers.svg" class="size-16" alt="Homeserver icon">Homelab server</a>
+                            <a class="md:mt-12 flex flex-col flex-wrap text-sm lg:text-lg items-center" href="mailto:bharat.madho@student.ap.be" target="_blank" rel="noopener" role="button">
+                                <img src="assets/email.svg" class="size-16" alt="email icon">Email</a>
+                            <a class="md:mt-12 flex flex-col flex-wrap text-sm lg:text-lg items-center" href="" target="_blank" rel="noopener" role="button">
+                                <img src="assets/whatsapp.svg" class="size-16" alt="Whatsapp icon">Whatsapp</a> -->
+
+
+                            <!-- <a><img src="assets/cookie.webp" alt="no cookies badge" aria-hidden="true"
+                                    class="size-fit"></a>
+                            <a><img src="assets/html5.webp" alt="HTML5 validated badge" aria-hidden="true"
+                                    class="size-fit"></a>
+                            <a><img src="assets/mobilefriendly.webp" alt="mobile friendly badge" aria-hidden="true"
+                                    class="size-fit"></a>
+                            <a rel="noopener noreferrer" href="https://lynx.browser.org/"><img src="assets/lynx.webp"
+                                    alt="lynx browser badge" aria-hidden="true" class="size-fit"></a>
+                            <a rel="noopener noreferrer" href="https://nicotine-plus.org/"><img src="assets/slsk.png"
+                                    alt="logo soulseek" class="size-fit"></a>
+                            <a rel="noopener noreferrer" href="https://matrix.org/"><img src="assets/matrix.webp"
+                                    alt="logo matrix" class="size-fit"></a>
+                            <a rel="noopener noreferrer" href=""><img src="assets/catboys.webp" alt="logo catboys"
+                                    class="hidden"></a>
+                            <a rel="noopener noreferrer" href="https://badge.les.bi"><img title="gay" class="hidden"
+                                    src="https://badge.les.bi/88x31/gay/gay/half/outset.svg"></a> -->
+
+                        </div>
+
+                        <p class="border-2 rounded-full w-full dark:border-[#5B8DFF] border-[#043DCD] md:my-8"></p>
+
+                        <div class="text-center md:py-12 py-4" role="navigation">
+
+                            <!-- Linktree
+                    <a class="md:pt-12 flex flex-col flex-wrap text-sm lg:text-xl" href="https://linktr.ee/Bharat_Madho" target="_blank" rel="noopener" role="button">
+                        <img src="assets/share.svg" class="md:h-12 m-4" alt="share icon">Social media</a>
+                    24 hour DJ set
+                    <a class="md:pt-12 flex flex-col flex-wrap text-sm lg:text-xl" href="https://youtube.com/playlist?list=PLMBWr3sifZU2U33Jy0vpYr0kuisDgreV_" target="_blank" rel="noopener" role="button">
+                        <img src="assets/playlist.svg" class="md:h-12 m-4" alt="mail icon">Liveset playlist</a>
+                    SoundCloud mixes and tracks                
+                    <a class="md:pt-12 flex flex-col flex-wrap text-sm lg:text-xl" href="https://soundcloud.com/bharatmadho" target="_blank" rel="noopener" role="button">
+                        <img src="assets/soundcloud.svg" class="md:h-12 m-4" alt="soundcloud icon">SoundCloud pagina</a>
+                     -->
+
+                        </div>
+
+
+                        <div class="md:hidden">
+
+
+                            <div class="text-center grid md:grid-cols-3 grid-cols-1 ">
+                                <div
+                                    class="m-4 border border-[#000000] rounded-full md:rounded-sm bg-sky-300 md:shadow-xl">
+                                    <a href="homeserver.html"><img src="assets/nix.webp"
+                                            class="w-full h-36 rounded-full object-cover md:rounded md:w-full" alt="p1">
+                                        <h2 class="text-center font-bold px-12 sm:px-2 my-1 font-mono tracking-widest">
+                                            Homeserver</h2>
+                                    </a>
+                                </div>
+                                <div
+                                    class="m-4 border border-[#000000] rounded-full md:rounded-sm bg-sky-300 md:shadow-xl">
+                                    <a href="navidrome.html"><img src="assets/navi.webp"
+                                            class="w-full h-36 rounded-full object-cover md:rounded md:w-full" alt="p2">
+                                        <h2 class="text-center font-bold px-12 sm:px-2 my-1 font-mono tracking-widest">
+                                            Muziek bibliotheek</h2>
+                                    </a>
+                                </div>
+                                <div
+                                    class="m-4 border border-[#000000] rounded-full md:rounded-sm bg-sky-300 md:shadow-xl">
+                                    <a href="thuisnetwerk.html"><img src="assets/topology.svg"
+                                            class=" h-36 rounded-full object-cover md:rounded w-full" alt="project 3">
+                                        <h2 class="text-center font-bold px-12 sm:px-2 my-1 font-mono tracking-widest">
+                                            Thuisnetwerk</h2>
+                                    </a>
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+        </div>
     </main>
 
-<footer class="bg-gradient-to-r from-[#000000] via-blue-400 to-[#b8e6fe] fixed hidden md:block bottom-0 left-0 z-20 w-full p-4 border-t border-default shadow-sm md:flex md:items-center md:justify-between md:p-6">
-    <h2 class="text-gray-300 font-serif text-sm text-body sm:text-center">&copy; 2026 <a href="tos.html" class="hover:underline">Bharat Madho</a>. All Rights Reserved.
-    </h2>
-    <ul class="flex flex-wrap items-center mt-3 text-sm font-medium text-body sm:mt-0">
-        <li>
-            <a href="index.html" class="underline me-4 md:me-6">Home</a>
-        </li>
-        <li>
-            <a href="project.html" class="hover:underline me-4 md:me-6">Project</a>
-        </li>
-        <li>
-            <a href="portfolio.html" class="hover:underline me-4 md:me-6">Portfolio</a>
-        </li>
-        <li>
-            <a href="contact.html" class="hover:underline me-4">Contact</a>
-        </li>
-    </ul>
-</footer>
+    <footer
+        class="bg-gradient-to-r from-[#000000] via-blue-400 to-[#b8e6fe] dark:from-[#050914] dark:via-[#1E3A8A] dark:to-[#0B1120] fixed hidden md:block bottom-0 left-0 z-20 w-full p-4 border-t border-default shadow-sm md:flex md:items-center md:justify-between md:p-6">
+        <h2 class="text-gray-300 font-serif text-sm text-body sm:text-center">&copy; <span data-jaar=""></span> <a  
+                class="hover:underline">Bharat Madho</a>. All Rights Reserved.
+        </h2>
+        <ul class="flex flex-wrap items-center mt-3 text-sm font-medium text-body sm:mt-0">
+            <li>
+                <a href="index.html" class="underline me-4 md:me-6">Home</a>
+            </li>
+            <!-- <li>
+            <a href="homeserver.html" class="hover:underline me-4 md:me-6">Project</a>
+        </li> -->
+            <li>
+                <a href="portfolio.html" class="hover:underline me-4 md:me-6">Portfolio</a>
+            </li>
+            <li>
+                <a href="contact.html" class="hover:underline me-4">Contact</a>
+            </li>
+        </ul>
+    </footer>
 
 </body>
+
 </html>

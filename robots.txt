@@ -153,3 +153,5 @@ User-agent: YandexAdditionalBot
 User-agent: YouBot
 User-agent: ZanistaBot
 Disallow: /
+
+Sitemap: https://bharat-madho.netlify.app/sitemap.xml

@@ -1,186 +1,205 @@
 <!DOCTYPE html>
 <html lang="nl-BE">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portfoliopagina voor de portfolio van Bharat Madho">
+    <meta name="description" content="Portfoliopagina index met alle projecten voor de portfolio van Bharat Madho">
     <title>Portfolio</title>
-    <link rel="icon" type="image/png" href="assets/favicon.png"/>
+    <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <meta name="theme-color" content="#1d4ed8" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#1e3a8a" media="(prefers-color-scheme: dark)">
     <link rel="stylesheet" href="css/tailwind.css">
     <link rel="stylesheet" href="css/style.css">
+    <script defer src="js/menu.js"></script>
+    <script defer src="js/portfolio.js"></script>
+    <script defer src="js/dark-mode.js"></script>
+    <script defer src="js/jaar.js"></script>
+
+
 </head>
 
-<body>
-    <header class="flex tracking-tighter font-mono gap-4 justify-between p-1 md:p-4 bg-gradient-to-r from-white-100 via-blue-400 to-[#b8e6fe]">
-        <a rel="noopener noreferrer" href="index.html" aria-label="logo Bharat">
-            <img class="w-34 h-12 md:w-48 md:h-16" alt="logo Bharat" src="assets/logo2.svg">
-        </a>
+<body class="ibm-font  dark:bg-[#0b1120] text-black dark:text-[#E5EDFF]">
+    <header
+    class="flex tracking-tighter flex-wrap items-center justify-between mx-auto px-4 bg-gradient-to-r from-[#FFFFFF] via-blue-400 to-[#b8e6fe] dark:from-[#0B1120] dark:via-[#1E4FBF] dark:to-[#0F2A5C]">
 
-        <input type="checkbox" id="menu-knop" class="peer sr-only" aria-label="menu-knop" aria-controls="mobile-menu"/>
-        
-        
-        <nav class="hidden peer-checked:block sm:block md:text-2xl flex flex-cols text-center" aria-label="Hoofdmenu">    
-            <div id="menu" class="cursor-pointer no-underline p-4 gap-2">
-            <ul>
-            <li class="delay-125 duration-400 px-1 block rounded-sm relative after:bg-blue-800 after:absolute after:h-1 after:w-0 after:bottom-0 after:left-0 hover:after:w-full after:transition-all after:duration-300">
-                <a href="index.html">Home</a>
-            </li>
-            <li class="delay-125 duration-400 px-1 block rounded-sm relative after:bg-blue-800 after:absolute after:h-1 after:w-0 after:bottom-0 after:left-0 hover:after:w-full after:transition-all after:duration-300">
-                <a href="project.html">Project</a>
-            </li>
-            <li class="delay-125 duration-400 px-1 block rounded-sm relative after:bg-blue-800 after:absolute after:h-1 after:bottom-0 after:left-0 after:w-full after:transition-all after:duration-300">
-                <a href="portfolio.html" aria-current="page">Portfolio</a>
-            </li>
-            <li class="delay-125 duration-400 px-1 block rounded-sm relative after:bg-blue-800 after:absolute after:h-1 after:w-0 after:bottom-0 after:left-0 hover:after:w-full after:transition-all after:duration-300">
-                <a href="contact.html">Contact</a>
-            </li>
-            </ul>
-            </div>    
+    <a rel="noopener noreferrer" href="index.html" aria-label="logo Bharat" class="order-1 sm:order-first">
+        <img class="w-34 h-12 md:w-48 md:h-16 hidden sm:block" alt="logo Bharat" src="assets/logo2.svg" />
+        <img class="size-12 sm:hidden block" alt="logo Bharat" src="assets/logo_small2.svg" />
+    </a>
 
-        </nav>
-        <label for="menu-knop" class="cursor-pointer rounded-xl border border-[#043DCD] peer-focus-visible:outline-2 sm:hidden w-12 h-8 mt-4 bg-sky-50 text-sm">
-            <svg xmlns="http://www.w3.org/2000/svg" class="w-full h-full" viewBox="0 0 24 24">
-                <rect x="3" y="5" width="18" height="2" rx="1"/>
-                <rect x="3" y="11" width="18" height="2" rx="1"/>
-                <rect x="3" y="17" width="18" height="2" rx="1"/>
+    <div class="contents sm:flex">
+        <input type="checkbox" id="menu-knop" class="peer sr-only" aria-label="menu-knop" aria-controls="mobile-menu" />
+
+        <!-- hamburger -->
+        <label for="menu-knop"
+            class="order-2 ml-auto flex sm:hidden cursor-pointer w-12 h-8 rounded-xl border border-[#043DCD] bg-sky-50 text-black peer-focus-visible:outline-2
+                   dark:border-[#5B8DFF] dark:bg-[#1C2F4D] dark:text-[#E5EDFF]">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-full h-full fill-current" viewBox="0 0 24 24">
+                <rect x="3" y="5" width="18" height="2" rx="1" />
+                <rect x="3" y="11" width="18" height="2" rx="1" />
+                <rect x="3" y="17" width="18" height="2" rx="1" />
             </svg>
         </label>
-    </header>
+
+        <!-- nav -->
+        <nav class="order-4 sm:order-2 basis-full sm:basis-auto uppercase font-mono hidden w-full sm:w-auto peer-checked:block sm:block mx-2 pb-2 sm:pb-0 text-right"
+            aria-label="Hoofdmenu" role="navigation">
+
+            <ul class="flex flex-col sm:flex-row sm:gap-4 md:text-xl sm:pt-3">
+                <li>
+                    <a href="index.html" class="group">Home
+                        <span
+                            class="block max-w-0 group-hover:max-w-full transition-all duration-500 h-1 rounded-full bg-[#043DCD] dark:bg-[#5B8DFF]"></span>
+                    </a>
+                </li>
+                <li class="group relative">
+                    <a href="portfolio.html" aria-current="page" class="group">Portfolio
+                        <span class="block w-full h-1 rounded-full bg-[#043DCD] dark:bg-[#5B8DFF]"></span>
+                    </a>
+                    <ul
+                        class="sm:absolute right-0 top-full hidden min-w-max rounded-lg border dark:border-[#5B8DFF] dark:bg-[#111C33] border-[#043DCD] bg-sky-50 p-4 shadow group-hover:block group-focus-within:block">
+                        <li>
+                            <a href="homeserver.html"
+                                class="group block rounded px-3 py-2 hover:bg-gray-200 dark:hover:bg-[#1E2A44] hover:underline hover:underline-offset-8">Home
+                                Server
+                            </a>
+                        </li>
+                        <li>
+                            <a href="navidrome.html"
+                                class="block rounded px-3 py-2 hover:bg-gray-200 dark:hover:bg-[#1E2A44] hover:underline hover:underline-offset-8">Music
+                                streaming service
+                            </a>
+                        </li>
+                        <li>
+                            <a href="thuisnetwerk.html"
+                                class="block rounded px-3 py-2 hover:bg-gray-200 dark:hover:bg-[#1E2A44] hover:underline hover:underline-offset-8">Thuisnetwerk</a>
+                        </li>
+                        <li>
+                            <a href="webwiz.html"
+                                class="block rounded px-3 py-2 hover:bg-gray-200 dark:hover:bg-[#1E2A44] hover:underline hover:underline-offset-8">WebWiz</a>
+                        </li>
+                        <li>
+                            <a href="webtechnologie.html"
+                                class="block rounded px-3 py-2 hover:bg-gray-200 dark:hover:bg-[#1E2A44] hover:underline hover:underline-offset-8">Portfolio-website</a>
+                        </li>
+                        <li>
+                            <a href="backup.html"
+                                class="block rounded px-3 py-2 hover:bg-gray-200 dark:hover:bg-[#1E2A44] hover:underline hover:underline-offset-8">Back-ups</a>
+                        </li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="contact.html" class="group">Contact
+                        <span
+                            class="block max-w-0 group-hover:max-w-full transition-all duration-500 h-1 rounded-full bg-[#043DCD] dark:bg-[#5B8DFF]"></span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+
+        <!-- thema-knop -->
+        <div class="order-3 flex items-center self-center gap-4 sm:pt-2 mx-2">
+            <span class="hidden sm:block h-8 w-px bg-gray-400 dark:bg-gray-500" aria-hidden="true"></span>
+
+            <div class="relative inline-flex h-10 w-10">
+                <button
+                    id="modus-knop"
+                    type="button"
+                    aria-label="Wissel tussen licht en donker"
+                    class="h-full w-full cursor-pointer rounded-lg text-[0px] hover:bg-white/40 dark:hover:bg-gray-700"
+                ></button>
+
+                <!-- zon: zichtbaar in donkere modus -->
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"
+                    class="pointer-events-none absolute inset-0 m-auto hidden h-6 w-6 text-gray-700 dark:block dark:text-gray-200" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m6.364.386-1.591 1.591M21 12h-2.25m-.386 6.364-1.591-1.591M12 18.75V21m-4.773-4.227-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636M15.75 12a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0Z" />
+                </svg>
+
+                <!-- maan: zichtbaar in lichte modus -->
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"
+                    class="pointer-events-none absolute inset-0 m-auto block h-6 w-6 text-gray-700 dark:hidden dark:text-gray-200" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M21.752 15.002A9.72 9.72 0 0 1 18 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 0 0 3 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 0 0 9.002-5.998Z" />
+                </svg>
+            </div>
+        </div>
+    </div>
+</header>
 
     <main class="mb-0 md:mb-20">
 
-        <h1 class="ibm-font bg-[#DBE5FF] text-[#043DCD] px-12 py-12  text-6xl text-center md:text-left rounded-lg  sm:rounded-none mt-4 mb-2">Portfolio</h1>
-        
-    <div class="grid grid-cols-1 xl:grid-cols-3 md:grid-cols-6 gap-1 sm:gap-2 lg:gap-4 xl:gap-12 sm:m-2 md:mx-4">
-        <div class="xl:col-span-2 md:col-span-5 col-start-1 col-end-3 bg-[#b8e6fe] p-2 rounded-lg sm:rounded-sm shadow-xl flex items-center justify-between flex-col md:py-4 py-0">   
-                 
-           
-            <div class="grid grid-cols-1 mx-4 ">
-            <div class="grid grid-cols-3 my-4 bg-sky-300 md:shadow-xl">
-            <div class="col-span-1">
-                <a href="project.html"><img src="assets/nix.webp" class="rounded-sm md:h-24 h-full w-96 md:object-cover object-none" alt="project 1" aria-label="project 1"></a>
-            </div>
-            <div class="col-span-2 pl-4 h-full">
-              <h2 class="text-left font-bold">Home Server</h2>
-              <p class="mt-1 text-left">Lorem ipsum dolor sit amet consectetur adipisicing elit. Officiis, deserunt.
-              </p>
-            </div>
-            
-            </div>
-            
-            <div class="grid grid-cols-3 my-4 bg-sky-300 md:shadow-xl">
-            <div class="col-span-1">
-                <a href="project2.html"><img src="assets/navi.webp" class="rounded-sm md:h-24 h-full w-96 md:object-cover" alt="project 2" aria-label="project 2"></a>
-            </div>
-            <div class="col-span-2 pl-4 h-full">
-              <h2 class="text-left font-bold">Music streaming serivce</h2>
-              <p class="mt-1 text-left">Lorem ipsum dolor sit amet consectetur adipisicing elit. Officiis, deserunt.
-              </p>
-            </div>
-            
+        <h1
+            class="bg-[#DBE5FF] text-[#043DCD]  dark:bg-[#121A33] dark:text-[#5B8DFF]  px-12 py-12  text-6xl text-center md:text-left rounded-lg  sm:rounded-none mt-4 mb-2">
+            Portfolio</h1>
+
+
+        <!-- <div class="grid grid-cols-1 xl:grid-cols-3 md:grid-cols-6 gap-1 sm:gap-2 lg:gap-4 xl:gap-12 sm:m-2 md:mx-4"> -->
+        <div class="grid grid-cols-1 gap-1 sm:mx-2 md:mx-4">
+            <div
+                class="md:col-span-5 col-start-1 col-end-3 dark:bg-[#152238] bg-[#b8e6fe] p-2 rounded-lg sm:rounded-sm shadow-xl flex justify-between flex-col md:py-4 py-0">
+
+
+                <p id="melding" role="status" class="mt-4 text-gray-700 dark:text-[#9FB3D9]">Projecten laden…</p>
+
+
+
+
+                <div class="grid grid-cols-1 mx-4" id="lijst">
+
+                </div>
+
             </div>
 
-            <div class="grid grid-cols-3 my-4 bg-sky-300 md:shadow-xl">
-            <div class="col-span-1">
-                <a href="project3.html"><img src="assets/topology.svg" class="rounded-sm md:h-24 h-full w-96 object-cover" alt="project 3" aria-label="project 3"></a>
-            </div>
-            <div class="col-span-2 pl-4 h-full">
-              <h2 class="text-left font-bold">Thuisnetwerk</h2>
-              <p class="mt-1 text-left">Lorem ipsum dolor sit amet consectetur adipisicing elit. Officiis, deserunt.
-              </p>
-            </div>
-            
-            </div>
+            <!-- <aside class="m-0 bg-sky-100 px-2 rounded-lg sm:rounded-sm shadow-xl"> -->
 
-            <div class="grid grid-cols-3 my-4 bg-sky-300 md:shadow-xl">
-            <div class="col-span-1">
-                <a href="projectx.html"><img src="assets/placeholder.webp" class="rounded-sm md:h-24 h-full w-96 object-cover" alt="project 4" aria-label="project 4"></a>
-            </div>
-            <div class="col-span-2 pl-4 wh-full">
-              <h2 class="text-left font-bold">Icecast radio service</h2>
-              <p class="mt-1 text-left">Lorem ipsum dolor sit amet consectetur adipisicing elit. Officiis, deserunt.
-              </p>
-            </div>
-            
-            </div>
-
-            <div class="grid grid-cols-3 my-4 bg-sky-300 md:shadow-xl">
-            <div class="col-span-1">
-                <a href="projectx.html"><img src="assets/placeholder.webp" class="rounded-sm md:h-24 h-full w-96 object-cover" alt="project 5" aria-label="project 5"></a>
-            </div>
-            <div class="col-span-2 pl-4 h-full">
-              <h2 class="text-left font-bold">Music Production</h2>
-              <p class="mt-1 text-left">Lorem ipsum dolor sit amet consectetur adipisicing elit. Officiis, deserunt.
-              </p>
-            </div>
-            
-            </div>
-
-            <div class="grid grid-cols-3 my-4 bg-sky-300 md:shadow-xl">
-            <div class="col-span-1">
-                <a href="projectx.html"><img src="assets/placeholder.webp" class="rounded-sm md:h-24 h-full w-96 object-cover" alt="project 6" aria-label="project 6"></a>
-            </div>
-            <div class="col-span-2 pl-4 h-full">
-              <h2 class="text-left font-bold">IRC Chat</h2>
-              <p class="mt-1 text-left">Lorem ipsum dolor sit amet consectetur adipisicing elit. Officiis, deserunt.
-              </p>
-            </div>
-            
-            </div>
-
-            <div class="grid grid-cols-3 my-4 bg-sky-300 md:shadow-xl">
-            <div class="col-span-1">
-                <a href="projectx.html"><img src="assets/placeholder.webp" class="rounded-sm md:h-24 h-full w-96 object-cover" alt="project 7" aria-label="project 7"></a>
-            </div>
-            <div class="col-span-2 pl-4 h-full">
-              <h2 class="text-left font-bold">To Be Announced</h2>
-              <p class="mt-1 text-left">Lorem ipsum dolor sit amet consectetur adipisicing elit. Officiis, deserunt.
-              </p>
-            </div>
-            
-            </div>
-            
-            </div>
-      
+            </aside>
         </div>
-        <aside class="bg-sky-100 p-2 rounded-lg sm:rounded-sm shadow-xl">
-            <div class="text-center grid grid-cols-4 md:grid-cols-1 md:py-12 py-4" role="navigation">
-                    
-                <!-- Linktree -->
-                    <a class="md:pt-12 flex flex-col flex-wrap text-sm lg:text-xl" href="https://linktr.ee/Bharat_Madho" target="_blank" rel="noopener" role="button">
-                        <img src="assets/share.svg" class="h-12 md:h-24 m-4" alt="share icon">Social media</a>
-                    <!-- 24 hour DJ set -->
-                    <a class="md:pt-12 flex flex-col flex-wrap text-sm lg:text-xl" href="https://youtube.com/playlist?list=PLMBWr3sifZU2U33Jy0vpYr0kuisDgreV_" target="_blank" rel="noopener" role="button">
-                        <img src="assets/playlist.svg" class="h-12 md:h-24 m-4" alt="mail icon">Liveset playlist</a>
-                    <!-- SoundCloud mixes and tracks -->                
-                    <a class="md:pt-12 flex flex-col flex-wrap text-sm lg:text-xl" href="https://soundcloud.com/bharatmadho" target="_blank" rel="noopener" role="button">
-                        <img src="assets/soundcloud.svg" class="h-12 md:h-24 m-4" alt="soundcloud icon">SoundCloud pagina</a>
-                    <!-- GitHub Portfolio -->                
-                    <a class="md:pt-12 flex flex-col flex-wrap text-sm lg:text-xl" href="https://github.com/bharat-madho/portfolio" target="_blank" rel="noopener" role="button">
-                        <img src="assets/github.svg" class="h-12 md:h-24 m-4" alt="GitHub icon">GitHub Portfolio</a>
-            </div>                 
-        </aside>
-    </div>
     </main>
 
-<footer class="bg-gradient-to-r from-[#000000] via-blue-400 to-[#b8e6fe] fixed hidden md:block bottom-0 left-0 z-20 w-full p-4 border-t border-default shadow-sm md:flex md:items-center md:justify-between md:p-6">
-    <h2 class="text-gray-300 font-serif text-sm text-body sm:text-center">&copy; 2026 <a href="tos.html" class="hover:underline">Bharat Madho</a>. All Rights Reserved.
-    </h2>
-    <ul class="flex flex-wrap items-center mt-3 text-sm font-medium text-body sm:mt-0">
-        <li>
-            <a href="index.html" class="hover:underline me-4 md:me-6">Home</a>
-        </li>
-        <li>
-            <a href="project.html" class="hover:underline me-4 md:me-6">Project</a>
-        </li>
-        <li>
-            <a href="portfolio.html" class="underline me-4 md:me-6">Portfolio</a>
-        </li>
-        <li>
-            <a href="contact.html" class="hover:underline me-4">Contact</a>
-        </li>
-    </ul>
-</footer>
+    <footer
+        class="bg-gradient-to-r from-[#000000] via-blue-400 to-[#b8e6fe] dark:from-[#050914] dark:via-[#1E3A8A] dark:to-[#0B1120]  fixed hidden md:block bottom-0 left-0 z-20 w-full p-4 border-t border-default shadow-sm md:flex md:items-center md:justify-between md:p-6">
+        <h2 class="text-gray-300 font-serif text-sm text-body sm:text-center">&copy; <span data-jaar=""></span> <a
+                class="hover:underline">Bharat Madho</a>. All Rights Reserved.
+        </h2>
+        <ul class="flex flex-wrap items-center mt-3 text-sm font-medium text-body sm:mt-0">
+            <li>
+                <a href="index.html" class="hover:underline me-4 md:me-6">Home</a>
+            </li>
+
+            <li>
+                <a href="portfolio.html" class="underline me-4 md:me-6">Portfolio</a>
+            </li>
+            <li>
+                <a href="contact.html" class="hover:underline me-4">Contact</a>
+            </li>
+        </ul>
+    </footer>
+
+
+
+    <template id="sjabloon">
+        <div class="">
+            <article class="grid sm:grid-cols-6 my-4 dark:bg-[#1C2F4D] bg-sky-300 md:shadow-xl sm:rounded-r-full">
+                <div class="col-span-3 sm:col-span-1">
+                    <img data-veld="afbeelding" src="assets/placeholder.webp" alt="dit is een project" width=""
+                        height="" class="h-full rounded-sm object-cover">
+                </div>
+                <div class="col-span-5 pl-4 h-full ">
+                    <p data-veld="samenvatting" class="dark:text-[#E5EDFF] mt-1 pr-24 hidden sm:block "></p>
+                </div>
+            </article>
+            <div class="justify-center flex">
+                <a data-veld="kaart-link" href="#"
+                    class="border-2 dark:border-[#5B8DFF] border-[#043DCD] bg-sky-100 dark:bg-[#0B1120] py-1 px-4 w-max rounded-lg block hover:shadow-2xl hover:bg-sky-50">
+                    <h2 data-veld="titel" class="dark:text-[#E5EDFF] text-xs sm:text-base text-center font-bold"></h2>
+                </a>
+            </div>
+            <p class="border border-black dark:border-[#5B8DFF] my-4"></p>
+        </div>
+    </template>
 
 </body>
+
 </html>

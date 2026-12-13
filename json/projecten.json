@@ -1,0 +1,51 @@
+[
+{
+"titel": "Home Server",
+"samenvatting": "Een Proxmox-server waarop ik NixOS als virtuele machine draai, voor het hosten van eigen diensten, applicaties en netwerkgerelateerde projecten.",
+"afbeelding": "assets/nix.webp",
+"alt": "Terminal met fastfetch-uitvoer van de NixOS-thuisserver",
+"link": "homeserver.html"
+},
+{
+"titel": "Music streaming service",
+"samenvatting": "Een zelfgehoste Navidrome-muziekserver waarmee ik mijn persoonlijke muziekbibliotheek overal kan beheren, doorbladeren en streamen.",
+"afbeelding": "assets/navi.webp",
+"alt": "Webinterface van Navidrome met albumhoezen",
+"link": "navidrome.html"
+},
+{
+"titel": "Thuisnetwerk",
+"samenvatting": "Een zelfontworpen thuisnetwerk met 10 Gbps glasvezel, VLAN-segmentatie, managed switching en UniFi access points.",
+"afbeelding": "assets/topology.svg",
+"alt": "Topologie van het thuisnetwerk met switch, access points en VLANs",
+"link": "thuisnetwerk.html"
+},
+{
+"titel": "WebWiz",
+"samenvatting": "Een netwerkontwerpproject waarbij een volledige netwerkinfrastructuur voor een fictief bedrijf werd uitgewerkt, inclusief bekabeling, netwerkapparatuur, wifi en IP-telefonie.",
+"afbeelding": "assets/rack.webp",
+"alt": "Afbeelding van racklayout en poortconfiguratie",
+"link": "webwiz.html"
+  },
+  {
+"titel": "Webtechnologie portfolio",
+"samenvatting": "Mijn persoonlijke portfoliowebsite, gebouwd met HTML en CSS, waarin ik mijn projecten, technische vaardigheden en ervaringen presenteer.",
+"afbeelding": "assets/webtech.webp",
+"alt": "Schermafbeelding van mijn portfolio en prestaties in lighthouse",
+"link": "webtechnologie.html"
+  },
+  {
+"titel": "Icecast radio broadcast",
+"samenvatting": "Dit onafgemaakte project komt weldra online.",
+"afbeelding": "assets/placeholder.webp",
+"alt": "Tijdelijke afbeelding voor het project IRC Chat",
+"link": "projectx.html"
+  },
+{
+"titel": "Back-ups voor een familiebedrijf",
+"samenvatting": "Een toekomstig plan om elke nacht automatisch een kopie van alle bestanden te bewaren.",
+"afbeelding": "assets/placeholder.webp",
+"alt": "Een tekening van een computer, een schijf en een wolk",
+"link": "projectx.html"
+}
+]
