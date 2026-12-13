@@ -1,18 +1,8 @@
-User-agent: MJ12bot
-Crawl-Delay: 10
-
-user-agent: AhrefsBot
-Crawl-Delay: 10
-
+User-agent: MJ12bo
+user-agent: Ahrefs
 User-agent: Exabot
-Crawl-Delay: 10
-
 User-Agent: bingbot
-Crawl-Delay: 10
-
 User-agent: Baiduspider
-Crawl-Delay: 10
-
 User-agent: AddSearchBot
 User-agent: AI2Bot
 User-agent: AI2Bot-DeepResearchEval
@@ -153,5 +143,8 @@ User-agent: YandexAdditionalBot
 User-agent: YouBot
 User-agent: ZanistaBot
 Disallow: /
+
+User-agent: *
+Allow: /
 
 Sitemap: https://bharat-madho.netlify.app/sitemap.xml
